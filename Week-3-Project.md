@@ -28,4 +28,4 @@ Time spent: 16 hours
 
 ### Walkthrough
 
-![Video Walkthrough](twitter.gif)
+![Video Walkthrough](https://raw.githubusercontent.com/MattHo/iOSTwitter/master/twitter.gif)
